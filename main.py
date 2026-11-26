@@ -10,9 +10,8 @@ import os
 # The entry: one line, under 200 characters, that renames a planet and
 # gives the why in the same breath. Tightened across revisions.
 ENTRY = (
-    "Rename Saturn to Wristwatch: it's the only planet already "
-    "wearing a band, running on time, and complimented on its "
-    "rings at every moon meeting."
+    "Rename Jupiter to Middle Child: biggest, loudest, takes the "
+    "hit for everyone else, and still nobody remembers its birthday."
 )
 
 OUTPUT_NAME = "entry.txt"

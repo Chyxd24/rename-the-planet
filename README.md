@@ -5,8 +5,8 @@ solar system, plus the why, in a single line under 200 characters.
 
 ## The entry
 
-> Rename Saturn to Wristwatch: it's the only planet already wearing a band,
-> running on time, and complimented on its rings at every moon meeting.
+> Rename Jupiter to Middle Child: biggest, loudest, takes the hit for
+> everyone else, and still nobody remembers its birthday.
 
 ## How it runs
 
